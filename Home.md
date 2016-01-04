@@ -1,1 +1,1 @@
-Welcome to the radiant wiki!
+Welcome to the bioCancer wiki!
